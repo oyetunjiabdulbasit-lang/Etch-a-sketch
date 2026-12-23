@@ -1,0 +1,18 @@
+{
+  "name": "Etch-a-Sketch",
+  "short_name": "Etch-a-Sketch",
+  "description": "A simple offline drawing grid.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f8",
+  "theme_color": "#3157d5",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3157d5">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Etch-a-Sketch</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <p class="eyebrow">A little digital creativity</p>
+      <h1>Etch-a-Sketch</h1>
+      <p class="subtitle">Move your mouse across the squares and make something.</p>
+    </header>
+
+    <section class="controls" aria-label="Sketch pad controls">
+      <button id="resize-button" type="button">Change grid size</button>
+      <button id="clear-button" class="secondary" type="button">Clear board</button>
+      <span id="grid-info" aria-live="polite">16 × 16 squares</span>
+    </section>
+
+    <div id="grid-container" class="grid-container" aria-label="Drawing grid"></div>
+
+    <p class="hint">Tip: Click “Change grid size” to choose between 1 and 100 squares per side.</p>
+  </main>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

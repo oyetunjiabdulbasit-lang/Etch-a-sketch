@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff4d4f"/>
+      <stop offset=".48" stop-color="#e50935"/>
+      <stop offset="1" stop-color="#7c1cff"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#ff6b6b"/>
+      <stop offset=".55" stop-color="#f52248"/>
+      <stop offset="1" stop-color="#a90038"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151a2d"/>
+      <stop offset="1" stop-color="#080d1c"/>
+    </linearGradient>
+    <linearGradient id="cursor" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="12"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- App tile -->
+  <rect x="20" y="20" width="472" height="472" rx="112" fill="#080d1c"/>
+  <rect x="25" y="25" width="462" height="462" rx="106" fill="url(#bg)"/>
+  <path d="M72 115 Q78 55 145 52 H362" fill="none" stroke="#ffffff" stroke-opacity=".24" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- Etch board -->
+  <g filter="url(#shadow)">
+    <rect x="66" y="72" width="380" height="368" rx="48" fill="url(#frame)" stroke="#ff9aa8" stroke-opacity=".55" stroke-width="3"/>
+    <rect x="88" y="94" width="336" height="278" rx="25" fill="url(#screen)" stroke="#3a1730" stroke-width="7"/>
+  </g>
+
+  <!-- Color grid -->
+  <g stroke="#ffffff" stroke-opacity=".10" stroke-width="1.5">
+    <rect x="108" y="114" width="34" height="34" rx="7" fill="#ff3b4e"/>
+    <rect x="151" y="114" width="34" height="34" rx="7" fill="#ff7a24"/>
+    <rect x="194" y="114" width="34" height="34" rx="7" fill="#ffc329"/>
+    <rect x="237" y="114" width="34" height="34" rx="7" fill="#e8f52c"/>
+    <rect x="280" y="114" width="34" height="34" rx="7" fill="#72e83c"/>
+    <rect x="323" y="114" width="34" height="34" rx="7" fill="#22d68a"/>
+    <rect x="366" y="114" width="34" height="34" rx="7" fill="#19c9d8"/>
+
+    <rect x="108" y="157" width="34" height="34" rx="7" fill="#ff672e"/>
+    <rect x="151" y="157" width="34" height="34" rx="7" fill="#ffb52b"/>
+    <rect x="194" y="157" width="34" height="34" rx="7" fill="#f4e52c"/>
+    <rect x="237" y="157" width="34" height="34" rx="7" fill="#a9ed2f"/>
+    <rect x="280" y="157" width="34" height="34" rx="7" fill="#36df67"/>
+    <rect x="323" y="157" width="34" height="34" rx="7" fill="#13cfae"/>
+    <rect x="366" y="157" width="34" height="34" rx="7" fill="#16b9e8"/>
+
+    <rect x="108" y="200" width="34" height="34" rx="7" fill="#ff9b25"/>
+    <rect x="151" y="200" width="34" height="34" rx="7" fill="#e8e52b"/>
+    <rect x="194" y="200" width="34" height="34" rx="7" fill="#b4ec31"/>
+    <rect x="237" y="200" width="34" height="34" rx="7" fill="#45df63"/>
+    <rect x="280" y="200" width="34" height="34" rx="7" fill="#18d1b7"/>
+    <rect x="323" y="200" width="34" height="34" rx="7" fill="#1db5ef"/>
+    <rect x="366" y="200" width="34" height="34" rx="7" fill="#2884f5"/>
+
+    <rect x="108" y="243" width="34" height="34" rx="7" fill="#e6e52a"/>
+    <rect x="151" y="243" width="34" height="34" rx="7" fill="#a5ed32"/>
+    <rect x="194" y="243" width="34" height="34" rx="7" fill="#42df77"/>
+    <rect x="237" y="243" width="34" height="34" rx="7" fill="#20d3d1"/>
+    <rect x="280" y="243" width="34" height="34" rx="7" fill="#239ff1"/>
+    <rect x="323" y="243" width="34" height="34" rx="7" fill="#326cf2"/>
+    <rect x="366" y="243" width="34" height="34" rx="7" fill="#6546eb"/>
+
+    <rect x="108" y="286" width="34" height="34" rx="7" fill="#31cce8"/>
+    <rect x="151" y="286" width="34" height="34" rx="7" fill="#269cf0"/>
+    <rect x="194" y="286" width="34" height="34" rx="7" fill="#326cf2"/>
+    <rect x="237" y="286" width="34" height="34" rx="7" fill="#6946ee"/>
+    <rect x="280" y="286" width="34" height="34" rx="7" fill="#9a3de9"/>
+    <rect x="323" y="286" width="34" height="34" rx="7" fill="#d238d9"/>
+    <rect x="366" y="286" width="34" height="34" rx="7" fill="#f13ba8"/>
+  </g>
+
+  <!-- Active tile and click rays -->
+  <rect x="190" y="153" width="42" height="42" rx="9" fill="#ffdf35" stroke="#ffffff" stroke-width="4" filter="url(#glow)"/>
+  <g stroke="#fff7c2" stroke-width="5" stroke-linecap="round">
+    <path d="M211 139 V128"/>
+    <path d="M185 145 L177 137"/>
+    <path d="M237 145 L245 137"/>
+  </g>
+
+  <!-- Minimal cursor pointer -->
+  <path d="M211 177 L211 259 Q211 267 219 263 L239 250 L251 281 Q255 291 264 287 L275 282 Q283 278 279 269 L266 240 L289 238 Q300 237 293 229 Z"
+        fill="url(#cursor)" stroke="#111827" stroke-width="9" stroke-linejoin="round" filter="url(#shadow)"/>
+
+  <!-- Two subtle control knobs -->
+  <g>
+    <circle cx="132" cy="404" r="24" fill="#171b2a" stroke="#ffb3bd" stroke-width="4"/>
+    <circle cx="132" cy="404" r="16" fill="#dce3ef"/>
+    <circle cx="380" cy="404" r="24" fill="#171b2a" stroke="#ffb3bd" stroke-width="4"/>
+    <circle cx="380" cy="404" r="16" fill="#dce3ef"/>
+    <path d="M123 396 Q132 388 141 396" fill="none" stroke="#ffffff" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M371 396 Q380 388 389 396" fill="none" stroke="#ffffff" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
