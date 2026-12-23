@@ -12,13 +12,13 @@ It allows users to create pixel-style artwork by hovering or clicking over grid 
 - **Simple Interface:** Clean and user-friendly design.
 - **Reset Grid:** Clear the drawing board and start again.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript (Vanilla JS)
 
-## 🚀 Getting Started
+## Getting Started
 
 Follow these steps to run the project locally.
 
@@ -40,7 +40,7 @@ Open `index.html` in your preferred web browser.
 
 Alternatively, use the Live Server extension in Visual Studio Code.
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Etch-a-sketch/
@@ -51,7 +51,7 @@ Etch-a-sketch/
 └── README.md
 ```
 
-## 📚 What I Learned
+## What I Learned
 
 Building this project helped me practise and improve my understanding of:
 
